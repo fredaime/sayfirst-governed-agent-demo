@@ -6,7 +6,7 @@ description = "A governed agent demonstration: the model proposes, the control p
 readme = "README.md"
 requires-python = ">=3.12,<3.15"
 license = "Apache-2.0"
-authors = [{ name = "fredaime", email = "frederic.aime@gmail.com" }]
+authors = [{ name = "fredaime", email = "contact@fredaime.com" }]
 classifiers = [
   "Development Status :: 4 - Beta",
   "Programming Language :: Python :: 3",

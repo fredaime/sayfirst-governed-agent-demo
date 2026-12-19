@@ -8,6 +8,10 @@ deciding whether the copy in front of them is the one these documents describe.
 
 ## Unreleased
 
+- `CODE_OF_CONDUCT.md` points to the project's code of conduct, kept in the
+  control plane. The `authors` address of the project file is
+  contact@fredaime.com.
+
 ## 0.3.3
 
 - Pins the control plane and the client at 0.3.3. No change to the demonstration's own
