@@ -243,7 +243,7 @@ checkpoints in memory, so a suspension dies with the process while the approval 
 | Repository | What it is | Distributions |
 |---|---|---|
 | [`sayfirst-control-plane`](https://github.com/fredaime/sayfirst-control-plane) | the daemon, the contract, the boundary, the policy format, the evidence chain | `sayfirst-contract`, `sayfirst-boundary`, the daemon, plus the stub and conformance kits |
-| [`sayfirst-cli`](https://github.com/fredaime/sayfirst-cli) | the `sayfirst` command: ask, trace, explain, evidence, approvals, instrument, packs | `sayfirst-cli` |
+| [`sayfirst-cli`](https://github.com/fredaime/sayfirst-cli) | the `sayfirst` command: ask, trace, explain, evidence, approvals, instrument, packs | `sayfirst-cli`, and `sayfirst`, the product installed whole |
 | `sayfirst-governed-agent-demo` | this repository: a LangGraph agent governed end to end | none — it is cloned and run |
 
 Inside this one, three things are kept apart and never collapsed: **observability** (what
